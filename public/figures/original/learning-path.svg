@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="380" viewBox="0 0 810 380" role="img" aria-labelledby="title">
+  <title id="title">学习路线总览</title>
+  <rect width="810" height="380" fill="#fafaf9"/>
+  <style>
+    .t { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#1c1917; }
+    .m { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#3f3a34; }
+    .w { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#fafaf9; }
+  </style>
+  
+  <rect x="40" y="70" width="300" height="280" rx="18" fill="#e5f3f1" stroke="#059669" stroke-width="2"/>
+  <text class="t" x="190" y="110" text-anchor="middle" font-size="16" font-weight="700">第一部分</text>
+  <text class="t" x="190" y="136" text-anchor="middle" font-size="20" font-weight="700">肌动学理论铺垫</text>
+  <text class="m" x="70" y="176" font-size="15">1  基本原理：面、轴、力、关节、肌肉</text>
+  <text class="m" x="70" y="206" font-size="15">2  上肢：肩、肘前臂、腕、手</text>
+  <text class="m" x="70" y="236" font-size="15">3  脊柱与头面，咀嚼与通气</text>
+  <text class="m" x="70" y="266" font-size="15">4  髋、膝、踝和足，以及步行</text>
+  <text class="m" x="70" y="306" font-size="14">先学会把动作说清楚</text>
+
+  <path d="M360 210 L420 210 L420 198 L452 220 L420 242 L420 230 L360 230 Z" fill="#059669"/>
+
+  <rect x="470" y="70" width="300" height="280" rx="18" fill="#f8ece6" stroke="#8a4b2f" stroke-width="2"/>
+  <text class="t" x="620" y="110" text-anchor="middle" font-size="16" font-weight="700">第二部分</text>
+  <text class="t" x="620" y="136" text-anchor="middle" font-size="20" font-weight="700">运动康复应用</text>
+  <text class="m" x="500" y="176" font-size="15">概述 · 愈合 · 评估与红旗</text>
+  <text class="m" x="500" y="206" font-size="15">负荷管理 · 重返运动</text>
+  <text class="m" x="500" y="236" font-size="15">扭伤拉伤，肩、膝、踝、腰原则</text>
+  <text class="m" x="500" y="266" font-size="15">拉伸与活动度 · 专业英语</text>
+  <text class="m" x="500" y="306" font-size="14">把原则用到可观察的训练上</text>
+  <text class="t" x="405" y="48" text-anchor="middle" font-size="22" font-weight="700">花羽运动康复笔记 · 学习顺序</text>
+
+<g data-term-footer="1"><text x="16" y="370.0" font-size="10" fill="#047857" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif">kinesiology  ·  sports rehabilitation</text></g>
+</svg>

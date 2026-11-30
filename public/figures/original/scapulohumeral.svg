@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" role="img" aria-labelledby="title">
+  <title id="title">肩肱配合</title>
+  <rect width="800" height="350" fill="#fafaf9"/>
+  <style>
+    .t { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#1c1917; }
+    .m { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#3f3a34; }
+    .w { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#fafaf9; }
+  </style>
+  
+  <text class="t" x="400" y="34" text-anchor="middle" font-size="20" font-weight="700">上举：盂肱和肩胛要一起分配运动</text>
+  <g transform="translate(140,80)">
+    <text class="t" x="110" y="20" text-anchor="middle" font-size="16" font-weight="700">手臂在体侧</text>
+    <ellipse cx="90" cy="90" rx="46" ry="70" fill="none" stroke="#8a5a12" stroke-width="3"/>
+    <rect x="70" y="50" width="50" height="28" rx="4" fill="#e5f3f1" stroke="#059669" stroke-width="2"/>
+    <text class="m" x="95" y="68" text-anchor="middle" font-size="11">肩胛</text>
+    <line x1="120" y1="70" x2="175" y2="150" stroke="#1c1917" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="118" cy="68" r="8" fill="#2f4c7a"/>
+    <text class="m" x="110" y="200" text-anchor="middle" font-size="13">关节盂大致朝外</text>
+  </g>
+  <path d="M300 160 L360 160 L360 148 L392 172 L360 196 L360 184 L300 184 Z" fill="#059669"/>
+  <g transform="translate(450,80)">
+    <text class="t" x="130" y="20" text-anchor="middle" font-size="16" font-weight="700">手臂举过头顶</text>
+    <ellipse cx="90" cy="110" rx="46" ry="70" fill="none" stroke="#8a5a12" stroke-width="3"/>
+    <g transform="rotate(-35 90 70)">
+      <rect x="70" y="50" width="50" height="28" rx="4" fill="#e5f3f1" stroke="#059669" stroke-width="2"/>
+      <text class="m" x="95" y="68" text-anchor="middle" font-size="11">肩胛</text>
+    </g>
+    <line x1="115" y1="48" x2="115" y2="-10" stroke="#1c1917" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="115" cy="50" r="8" fill="#2f4c7a"/>
+    <text class="m" x="150" y="200" text-anchor="middle" font-size="13">肩胛向上旋转，关节盂朝上</text>
+    <text class="m" x="150" y="220" text-anchor="middle" font-size="13">给肱骨让路</text>
+  </g>
+  <text class="m" x="400" y="330" text-anchor="middle" font-size="14">常见的“大约两份盂肱、一份肩胛”只是记忆帮手，不是每人必须达到的固定比例。</text>
+
+<g data-term-footer="1"><text x="16" y="340.0" font-size="10" fill="#047857" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif">scapula  ·  glenoid  ·  humerus</text></g>
+</svg>

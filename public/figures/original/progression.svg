@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" role="img" aria-labelledby="title">
+  <title id="title">进阶与退阶</title>
+  <rect width="800" height="330" fill="#fafaf9"/>
+  <style>
+    .t { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#1c1917; }
+    .m { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#3f3a34; }
+    .w { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#fafaf9; }
+  </style>
+  
+  <text class="t" x="400" y="34" text-anchor="middle" font-size="20" font-weight="700">进阶和退阶：一次只改一件事</text>
+  <text class="t" x="200" y="80" text-anchor="middle" font-size="16" font-weight="700">可以改的方向</text>
+  <g>
+    <rect x="60" y="100" width="280" height="36" rx="8" fill="#e5f3f1"/>
+    <text class="t" x="200" y="124" text-anchor="middle" font-size="15">幅度 · 从小到大</text>
+    <rect x="60" y="146" width="280" height="36" rx="8" fill="#fff" stroke="#e0d6c6"/>
+    <text class="t" x="200" y="170" text-anchor="middle" font-size="15">支撑 · 从有帮助到独立</text>
+    <rect x="60" y="192" width="280" height="36" rx="8" fill="#e5f3f1"/>
+    <text class="t" x="200" y="216" text-anchor="middle" font-size="15">速度 · 从慢到快</text>
+    <rect x="60" y="238" width="280" height="36" rx="8" fill="#fff" stroke="#e0d6c6"/>
+    <text class="t" x="200" y="262" text-anchor="middle" font-size="15">环境 · 从可预测到有干扰</text>
+  </g>
+  <!-- stairs -->
+  <g transform="translate(420,90)">
+    <path d="M20 180 H80 V140 H140 V100 H200 V60 H260 V20 H300" fill="none" stroke="#059669" stroke-width="6" stroke-linejoin="round"/>
+    <text class="t" x="160" y="210" text-anchor="middle" font-size="15" font-weight="700">一次只上（或退）一阶</text>
+    <text class="m" x="160" y="232" text-anchor="middle" font-size="13">同时改两件，就说不清是哪一件过重</text>
+  </g>
+
+<g data-term-footer="1"><text x="16" y="320.0" font-size="10" fill="#047857" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif">progression  ·  regression</text></g>
+</svg>

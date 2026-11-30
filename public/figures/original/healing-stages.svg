@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title">
+  <title id="title">愈合阶段</title>
+  <rect width="800" height="340" fill="#fafaf9"/>
+  <style>
+    .t { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#1c1917; }
+    .m { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#3f3a34; }
+    .w { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#fafaf9; }
+  </style>
+  
+  <text class="t" x="400" y="36" text-anchor="middle" font-size="20" font-weight="700">愈合阶段会重叠，不是整齐切换</text>
+  <text class="m" x="80" y="80" font-size="14">时间 →</text>
+  <line x1="80" y1="250" x2="740" y2="250" stroke="#1c1917" stroke-width="2"/>
+  <rect x="80" y="90" width="260" height="44" rx="8" fill="#8a3040"/>
+  <text class="w" x="210" y="118" text-anchor="middle" font-size="16" font-weight="700">炎症 / 保护</text>
+  <rect x="200" y="148" width="320" height="44" rx="8" fill="#8a5a12"/>
+  <text class="w" x="360" y="176" text-anchor="middle" font-size="16" font-weight="700">修复 / 新生组织还比较弱</text>
+  <rect x="360" y="206" width="380" height="44" rx="8" fill="#059669"/>
+  <text class="w" x="550" y="234" text-anchor="middle" font-size="16" font-weight="700">重塑 / 逐渐适应更高负荷</text>
+  <text class="m" x="400" y="286" text-anchor="middle" font-size="14">外观好转，常常发生在修复和重塑还没完成的时候。</text>
+  <text class="m" x="400" y="310" text-anchor="middle" font-size="13">这是教学用的重叠示意，不是某一种组织或某一个人的精确日历。</text>
+
+<g data-term-footer="1"><text x="16" y="330.0" font-size="10" fill="#047857" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif">inflammation  ·  repair  ·  remodeling</text></g>
+</svg>

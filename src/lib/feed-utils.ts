@@ -1,4 +1,4 @@
-import { getPostsWithLocaleOriginals } from './content/posts';
+import { getPostsWithLocaleOriginals, withoutExcludedSeries } from './content/posts';
 import { getAllFlows } from './content/flows';
 import { buildSlugRegistry, type SlugRegistryEntry } from './content/discovery';
 import { siteConfig } from '../../site.config';
@@ -97,7 +97,7 @@ export function getFeedItems(feedType: FeedType = 'main', includeFullContent: bo
     source: FeedContentSource;
   }
 
-  const getPostEntries = (): FeedEntry[] => getPostsWithLocaleOriginals().map((post) => {
+  const getPostEntries = (): FeedEntry[] => withoutExcludedSeries(getPostsWithLocaleOriginals()).map((post) => {
     const url = withTrailingSlash(`${baseUrl}${getPostUrl(post)}`);
     return {
       item: {

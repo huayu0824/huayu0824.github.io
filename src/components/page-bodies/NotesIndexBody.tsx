@@ -1,4 +1,5 @@
 import { getAllNotes, getNoteTags } from '@/lib/content/notes';
+import { requireNoteSource } from '@/lib/content/note-source';
 import { notFound } from 'next/navigation';
 import { firstPage, paginate } from '@/lib/pagination';
 import { localizeUrl } from '@/lib/urls';
@@ -40,7 +41,18 @@ export default function NotesIndexBody({ locale, page }: NotesIndexBodyProps) {
         />
       )}
       <NoteContent
-        notes={notes}
+        notes={notes.map(note => {
+          const source = requireNoteSource(note, locale);
+          return {
+            slug: note.slug,
+            date: note.date,
+            title: note.title,
+            excerpt: note.excerpt,
+            tags: note.tags,
+            sourceLabel: source?.label,
+            sourceHref: source ? localizeUrl(source.href, locale) : undefined,
+          };
+        })}
         tags={tags}
         pagination={
           page > 1 || totalPages > 1

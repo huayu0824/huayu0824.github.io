@@ -14,6 +14,8 @@ interface NoteItem {
   title: string;
   excerpt: string;
   tags: string[];
+  sourceLabel?: string;
+  sourceHref?: string;
 }
 
 interface NoteContentProps {
@@ -97,6 +99,14 @@ export default function NoteContent({ notes, tags, pagination }: NoteContentProp
                     {note.title}
                   </Link>
                 </h3>
+                {note.sourceHref && note.sourceLabel && (
+                  <p className="mb-2 text-sm">
+                    <Link href={note.sourceHref} className="no-underline text-muted hover:text-accent transition-colors">
+                      <span className="font-medium text-accent">{t('note_source')}</span>
+                      <span> {note.sourceLabel}</span>
+                    </Link>
+                  </p>
+                )}
                 <p className="text-sm text-muted leading-relaxed line-clamp-3">{note.excerpt}</p>
                 {note.tags.length > 0 && (
                   <div className="mt-2 flex flex-wrap gap-2">

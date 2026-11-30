@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" role="img" aria-labelledby="title">
+  <title id="title">重返运动台阶</title>
+  <rect width="800" height="350" fill="#fafaf9"/>
+  <style>
+    .t { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#1c1917; }
+    .m { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#3f3a34; }
+    .w { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#fafaf9; }
+  </style>
+  
+  <text class="t" x="400" y="34" text-anchor="middle" font-size="20" font-weight="700">重返是一层一层的台阶</text>
+  <rect x="80" y="220" width="200" height="70" rx="10" fill="#e5f3f1" stroke="#059669" stroke-width="2"/>
+  <text class="t" x="180" y="250" text-anchor="middle" font-size="16" font-weight="700">1 参与</text>
+  <text class="m" x="180" y="274" text-anchor="middle" font-size="13">能上课，负荷受限制</text>
+  <rect x="300" y="160" width="200" height="130" rx="10" fill="#fff" stroke="#2f4c7a" stroke-width="2"/>
+  <text class="t" x="400" y="250" text-anchor="middle" font-size="16" font-weight="700">2 回到项目</text>
+  <text class="m" x="400" y="274" text-anchor="middle" font-size="13">技术更完整，仍有规则</text>
+  <rect x="520" y="100" width="200" height="190" rx="10" fill="#f8ece6" stroke="#8a4b2f" stroke-width="2"/>
+  <text class="t" x="620" y="250" text-anchor="middle" font-size="16" font-weight="700">3 回到表现</text>
+  <text class="m" x="620" y="274" text-anchor="middle" font-size="13">速度、疲劳和对抗</text>
+  <text class="m" x="400" y="320" text-anchor="middle" font-size="14">中间不要把速度、变向和对抗同一天全部加上。学生不单独批准比赛。</text>
+
+<g data-term-footer="1"><text x="16" y="340.0" font-size="10" fill="#047857" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif">return to participation  ·  return to sport  ·  return to performance</text></g>
+</svg>

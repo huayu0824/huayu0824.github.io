@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-labelledby="title">
+  <title id="title">外负荷与内负荷</title>
+  <rect width="800" height="320" fill="#fafaf9"/>
+  <style>
+    .t { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#1c1917; }
+    .m { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#3f3a34; }
+    .w { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#fafaf9; }
+  </style>
+  
+  <text class="t" x="400" y="36" text-anchor="middle" font-size="20" font-weight="700">负荷要分成任务和反应来看</text>
+  <rect x="50" y="60" width="330" height="230" rx="16" fill="#e5f3f1"/>
+  <text class="t" x="215" y="100" text-anchor="middle" font-size="18" font-weight="700">外负荷</text>
+  <text class="m" x="215" y="140" text-anchor="middle" font-size="15">重量、次数、组数</text>
+  <text class="m" x="215" y="168" text-anchor="middle" font-size="15">距离、速度、幅度</text>
+  <text class="m" x="215" y="196" text-anchor="middle" font-size="15">休息、频率、接触程度</text>
+  <text class="m" x="215" y="240" text-anchor="middle" font-size="14">加在人身上的任务</text>
+  <rect x="420" y="60" width="330" height="230" rx="16" fill="#f8ece6"/>
+  <text class="t" x="585" y="100" text-anchor="middle" font-size="18" font-weight="700">内负荷</text>
+  <text class="m" x="585" y="140" text-anchor="middle" font-size="15">费力程度、呼吸、技术变形</text>
+  <text class="m" x="585" y="168" text-anchor="middle" font-size="15">疼痛变化、睡眠、次日酸胀</text>
+  <text class="m" x="585" y="196" text-anchor="middle" font-size="15">情绪和恢复感</text>
+  <text class="m" x="585" y="240" text-anchor="middle" font-size="14">人如何感受并响应这个任务</text>
+
+<g data-term-footer="1"><text x="16" y="310.0" font-size="10" fill="#047857" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif">external load  ·  internal load</text></g>
+</svg>

@@ -778,6 +778,7 @@ async function getNote(token, slug) {
         date: parsed.data.date || "",
         ...md.noteSummary(parsed.data, parsed.body),
         aliases: Array.isArray(parsed.data.aliases) ? parsed.data.aliases : [],
+        source: typeof parsed.data.source === "string" ? parsed.data.source : "",
         content: parsed.body,
         path: entry.path,
         url: `/notes/${slug}`,

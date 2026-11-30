@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title">
+  <title id="title">动作观察清单：蹲、髋铰链、弓步、单腿站</title>
+  <rect width="960" height="420" fill="#fafaf9"/>
+  <style>
+    .t { font-family: Inter, "Noto Sans SC", "Microsoft YaHei", sans-serif; fill:#1c1917; }
+    .m { fill:#78716c; }
+    .a { fill:#059669; }
+    .en { font-family: Inter, "Noto Sans SC", sans-serif; fill:#047857; }
+    .box { fill:#fff; stroke:#e7e5e4; stroke-width:1; }
+  </style>
+  <text class="t" x="28" y="32" font-size="18" font-weight="700">动作模式是观察清单，不是打分标准</text>
+  <text class="m" x="28" y="54" font-size="12">看控制在哪里丢：膝是否突然内扣、躯干是否一侧塌、足是否不敢着地。Slow first, then faster.</text>
+
+  <!-- squat -->
+  <rect class="box" x="24" y="72" width="220" height="310" rx="12"/>
+  <text class="t" x="40" y="100" font-size="16" font-weight="700">双腿蹲</text>
+  <text class="en" x="40" y="120" font-size="12">squat</text>
+  <circle cx="134" cy="168" r="14" fill="none" stroke="#059669" stroke-width="2"/>
+  <line x1="134" y1="182" x2="134" y2="230" stroke="#1c1917" stroke-width="2"/>
+  <line x1="134" y1="200" x2="100" y2="188" stroke="#1c1917" stroke-width="2"/>
+  <line x1="134" y1="200" x2="168" y2="188" stroke="#1c1917" stroke-width="2"/>
+  <line x1="134" y1="230" x2="108" y2="286" stroke="#1c1917" stroke-width="2"/>
+  <line x1="134" y1="230" x2="160" y2="286" stroke="#1c1917" stroke-width="2"/>
+  <line x1="108" y1="286" x2="96" y2="292" stroke="#1c1917" stroke-width="2"/>
+  <line x1="160" y1="286" x2="172" y2="292" stroke="#1c1917" stroke-width="2"/>
+  <text class="m" x="40" y="328" font-size="11">看膝内扣 valgus、</text>
+  <text class="m" x="40" y="346" font-size="11">躯干塌、足跟能否着地。</text>
+  <text class="en" x="40" y="366" font-size="11">knee valgus · trunk lean</text>
+
+  <!-- hinge -->
+  <rect class="box" x="256" y="72" width="220" height="310" rx="12"/>
+  <text class="t" x="272" y="100" font-size="16" font-weight="700">髋铰链</text>
+  <text class="en" x="272" y="120" font-size="12">hip hinge</text>
+  <circle cx="352" cy="200" r="14" fill="none" stroke="#059669" stroke-width="2"/>
+  <line x1="352" y1="214" x2="300" y2="248" stroke="#1c1917" stroke-width="2"/>
+  <line x1="352" y1="214" x2="352" y2="286" stroke="#1c1917" stroke-width="2"/>
+  <line x1="320" y1="228" x2="380" y2="228" stroke="#059669" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="352" y1="286" x2="338" y2="292" stroke="#1c1917" stroke-width="2"/>
+  <line x1="352" y1="286" x2="366" y2="292" stroke="#1c1917" stroke-width="2"/>
+  <text class="m" x="272" y="328" font-size="11">屈髋多于屈膝的俯身。</text>
+  <text class="m" x="272" y="346" font-size="11">看髋能否后移，腰是否代替。</text>
+  <text class="en" x="272" y="366" font-size="11">hip flexion · spine position</text>
+
+  <!-- lunge -->
+  <rect class="box" x="488" y="72" width="220" height="310" rx="12"/>
+  <text class="t" x="504" y="100" font-size="16" font-weight="700">弓步</text>
+  <text class="en" x="504" y="120" font-size="12">lunge</text>
+  <circle cx="584" cy="168" r="14" fill="none" stroke="#059669" stroke-width="2"/>
+  <line x1="584" y1="182" x2="584" y2="220" stroke="#1c1917" stroke-width="2"/>
+  <line x1="584" y1="220" x2="548" y2="286" stroke="#1c1917" stroke-width="2"/>
+  <line x1="584" y1="220" x2="636" y2="270" stroke="#1c1917" stroke-width="2"/>
+  <line x1="548" y1="286" x2="536" y2="292" stroke="#1c1917" stroke-width="2"/>
+  <line x1="636" y1="270" x2="650" y2="270" stroke="#1c1917" stroke-width="2"/>
+  <text class="m" x="504" y="328" font-size="11">迈步或下落时的控制。</text>
+  <text class="m" x="504" y="346" font-size="11">看前膝、骨盆是否水平。</text>
+  <text class="en" x="504" y="366" font-size="11">step · pelvic level</text>
+
+  <!-- single-leg -->
+  <rect class="box" x="720" y="72" width="220" height="310" rx="12"/>
+  <text class="t" x="736" y="100" font-size="16" font-weight="700">单腿站</text>
+  <text class="en" x="736" y="120" font-size="12">single-leg stance</text>
+  <circle cx="830" cy="168" r="14" fill="none" stroke="#059669" stroke-width="2"/>
+  <line x1="830" y1="182" x2="830" y2="250" stroke="#1c1917" stroke-width="2"/>
+  <line x1="830" y1="250" x2="830" y2="292" stroke="#1c1917" stroke-width="2"/>
+  <line x1="830" y1="230" x2="800" y2="260" stroke="#1c1917" stroke-width="2"/>
+  <line x1="830" y1="292" x2="818" y2="298" stroke="#1c1917" stroke-width="2"/>
+  <line x1="830" y1="292" x2="842" y2="298" stroke="#1c1917" stroke-width="2"/>
+  <text class="m" x="736" y="328" font-size="11">平衡和落地准备。</text>
+  <text class="m" x="736" y="346" font-size="11">看骨盆对侧是否下落。</text>
+  <text class="en" x="736" y="366" font-size="11">balance · hip drop</text>
+</svg>

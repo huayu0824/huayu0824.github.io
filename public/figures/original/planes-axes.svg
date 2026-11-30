@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380" role="img" aria-labelledby="title">
+  <title id="title">面与轴</title>
+  <rect width="800" height="380" fill="#fafaf9"/>
+  <style>
+    .t { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#1c1917; }
+    .m { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#3f3a34; }
+    .w { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#fafaf9; }
+  </style>
+  
+  <text class="t" x="400" y="36" text-anchor="middle" font-size="20" font-weight="700">三个面，三条垂直的轴</text>
+  <!-- person -->
+  <g transform="translate(400,80)" stroke="#1c1917" fill="none" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="0" cy="20" r="15"/>
+    <path d="M0 35 V118"/>
+    <path d="M-62 70 H62"/>
+    <path d="M0 118 L-30 200"/>
+    <path d="M0 118 L30 200"/>
+  </g>
+  <!-- sagittal (divides L/R): thin vertical plane through midline, seen as a tall rect in depth -->
+  <polygon points="400,70 400,290 250,250 250,40" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="2"/>
+  <text class="t" x="150" y="150" font-size="16" font-weight="700" fill="#059669">矢状面</text>
+  <text class="m" x="150" y="172" font-size="13">分成左右</text>
+  <text class="m" x="138" y="194" font-size="13">轴：左右走向</text>
+  <text class="m" x="138" y="214" font-size="13">常见：屈、伸</text>
+  <!-- frontal: plane facing us, a wide parallelogram -->
+  <polygon points="270,95 530,95 560,250 300,250" fill="#2f4c7a" fill-opacity="0.14" stroke="#2f4c7a" stroke-width="2"/>
+  <text class="t" x="580" y="150" font-size="16" font-weight="700" fill="#2f4c7a">额状面</text>
+  <text class="m" x="580" y="172" font-size="13">分成前后</text>
+  <text class="m" x="580" y="194" font-size="13">轴：前后走向</text>
+  <text class="m" x="580" y="214" font-size="13">常见：外展、内收</text>
+  <!-- transverse: horizontal -->
+  <polygon points="250,165 550,165 590,205 290,205" fill="#8a5a12" fill-opacity="0.2" stroke="#8a5a12" stroke-width="2"/>
+  <text class="t" x="400" y="330" text-anchor="middle" font-size="16" font-weight="700" fill="#8a5a12">水平面 · 分成上下 · 轴：上下走向 · 常见：旋转</text>
+  <text class="m" x="400" y="356" text-anchor="middle" font-size="13">大多数训练动作是三个面的组合。先指出主要发生在哪个面。</text>
+
+<g data-term-footer="1"><text x="16" y="370.0" font-size="10" fill="#047857" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif">sagittal plane  ·  frontal plane  ·  transverse plane</text></g>
+</svg>

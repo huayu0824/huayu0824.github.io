@@ -26,6 +26,19 @@ const NoteSchema = z.object({
   toc: z.boolean().optional().default(true),
   backlinks: z.boolean().optional().default(true),
   commentable: z.boolean().optional(),
+  /**
+   * Where this note was written from. One string, two surfaces:
+   * `series-slug/post-slug` for a series lesson, `posts/post-slug` for a
+   * standalone post. The notes index and the source page both read this
+   * field off the same file — nothing is copied into a second store.
+   */
+  source: z
+    .string()
+    .optional()
+    .transform((value) => {
+      const trimmed = value?.trim();
+      return trimmed ? trimmed : undefined;
+    }),
 });
 
 export interface NoteData {
@@ -38,6 +51,8 @@ export interface NoteData {
   toc: boolean;
   backlinks: boolean;
   commentable?: boolean;
+  /** `series/post` or `posts/post`. Absent when the note is not tied to a lesson. */
+  source?: string;
   content: string;
   excerpt: string;
   headings: Heading[];
@@ -72,6 +87,7 @@ function parseNoteFile(fullPath: string, slug: string, locale: string): NoteData
     toc: data.toc,
     backlinks: data.backlinks,
     commentable: data.commentable,
+    source: data.source,
     content: contentWithoutH1,
     excerpt,
     headings,

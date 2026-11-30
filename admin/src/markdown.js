@@ -103,7 +103,7 @@ export function applyFlowMeta(existing, input) {
 /* ---------------------------------------------------------------- 笔记字段 */
 
 // amytis 的 NoteSchema：title 必填，其余可选
-const NOTE_ORDER = ["title", "date", "tags", "draft", "aliases", "toc", "backlinks", "commentable"];
+const NOTE_ORDER = ["title", "date", "tags", "source", "draft", "aliases", "toc", "backlinks", "commentable"];
 
 export function applyNoteMeta(existing, input) {
     const out = { ...existing };
@@ -113,6 +113,11 @@ export function applyNoteMeta(existing, input) {
     if (input.tags !== undefined) out.tags = toList(input.tags);
     if (input.draft !== undefined) out.draft = Boolean(input.draft);
     if (input.aliases !== undefined) out.aliases = toList(input.aliases);
+    if (input.source !== undefined) {
+        const source = clean(input.source);
+        if (source) out.source = source;
+        else delete out.source;
+    }
     if (input.toc !== undefined) out.toc = Boolean(input.toc);
     if (input.backlinks !== undefined) out.backlinks = Boolean(input.backlinks);
 

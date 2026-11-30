@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" role="img" aria-labelledby="title">
+  <title id="title">红旗要停</title>
+  <rect width="800" height="320" fill="#fafaf9"/>
+  <style>
+    .t { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#1c1917; }
+    .m { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#3f3a34; }
+    .w { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#fafaf9; }
+  </style>
+  
+  <text class="t" x="400" y="36" text-anchor="middle" font-size="20" font-weight="700">红旗出现时，停下来并转诊</text>
+  <rect x="40" y="60" width="230" height="200" rx="16" fill="#f8ece6" stroke="#6a2e1f" stroke-width="2"/>
+  <text class="t" x="155" y="100" text-anchor="middle" font-size="18" font-weight="700">头与意识</text>
+  <text class="m" x="155" y="140" text-anchor="middle" font-size="14">外伤后意识改变</text>
+  <text class="m" x="155" y="164" text-anchor="middle" font-size="14">严重头痛、呕吐</text>
+  <text class="m" x="155" y="188" text-anchor="middle" font-size="14">疑似脑震荡要退出</text>
+  <text class="m" x="155" y="220" text-anchor="middle" font-size="14">不要同一天返回对抗</text>
+
+  <rect x="285" y="60" width="230" height="200" rx="16" fill="#f8ece6" stroke="#6a2e1f" stroke-width="2"/>
+  <text class="t" x="400" y="100" text-anchor="middle" font-size="18" font-weight="700">腰与马尾</text>
+  <text class="m" x="400" y="140" text-anchor="middle" font-size="14">鞍区麻木</text>
+  <text class="m" x="400" y="164" text-anchor="middle" font-size="14">大小便功能突然改变</text>
+  <text class="m" x="400" y="188" text-anchor="middle" font-size="14">进行性下肢无力</text>
+  <text class="m" x="400" y="220" text-anchor="middle" font-size="14">这是急症，不是休息一下</text>
+
+  <rect x="530" y="60" width="230" height="200" rx="16" fill="#f8ece6" stroke="#6a2e1f" stroke-width="2"/>
+  <text class="t" x="645" y="100" text-anchor="middle" font-size="18" font-weight="700">不能负重等</text>
+  <text class="m" x="645" y="140" text-anchor="middle" font-size="14">明显畸形、剧痛</text>
+  <text class="m" x="645" y="164" text-anchor="middle" font-size="14">完全不能着地或抬臂</text>
+  <text class="m" x="645" y="188" text-anchor="middle" font-size="14">症状一天比一天重</text>
+  <text class="m" x="645" y="220" text-anchor="middle" font-size="14">不确定时，先停再就医</text>
+  <text class="m" x="400" y="290" text-anchor="middle" font-size="14">转诊不是失败。本图只帮助记忆，不能代替医师判断。</text>
+
+<g data-term-footer="1"><text x="16" y="310.0" font-size="10" fill="#047857" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif">red flags  ·  concussion  ·  cauda equina</text></g>
+</svg>

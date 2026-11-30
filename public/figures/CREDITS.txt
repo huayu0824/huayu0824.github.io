@@ -1,0 +1,20 @@
+Illustration credits for 花羽运动康复笔记
+
+1) OpenStax Anatomy and Physiology 2e (CC BY 4.0)
+   Authors: J. Gordon Betts and others
+   Publisher: OpenStax, Rice University
+   License: Creative Commons Attribution 4.0 International
+   https://openstax.org/details/books/anatomy-and-physiology-2e
+   Access the book for free at https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction
+
+   Official JPEG files were downloaded from the OpenStax book archive and resized/compressed
+   for offline reading. Figure numbers, chapter pages, and captions are listed in
+   src/data/figures.ts and on the site's Sources page.
+
+2) Original diagrams in public/figures/original/
+   Created for these study notes. They are schematic teaching figures, not clinical data.
+
+Do not add figures from commercial anatomy software, or from copyrighted textbooks
+such as 《基础肌动学》.
+
+Updated with additional official OpenStax JPEGs and original diagrams such as movement-patterns.svg.

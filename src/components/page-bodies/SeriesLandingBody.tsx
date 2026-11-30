@@ -9,6 +9,8 @@ import { getTranslator } from '@/lib/i18n';
 import { getPostUrl, getPostUrlInCollection, getSeriesUrl, localizeUrl } from '@/lib/urls';
 import { firstPage, paginate } from '@/lib/pagination';
 import { siteConfig } from '../../../site.config';
+import MarkdownRenderer from '@/components/MarkdownRenderer';
+import { buildSlugRegistry } from '@/lib/content/discovery';
 
 const PAGE_SIZE = siteConfig.pagination.series;
 
@@ -137,6 +139,16 @@ export default function SeriesLandingBody({ locale, seriesSlug, page }: SeriesLa
           )}
         </div>
       </header>
+
+      {page === 1 && seriesData?.content?.trim() && (
+        <div className="max-w-3xl mx-auto mb-16">
+          <MarkdownRenderer
+            content={seriesData.content}
+            slug={seriesData.imageBaseSlug}
+            slugRegistry={buildSlugRegistry(locale)}
+          />
+        </div>
+      )}
 
       {/* Series Catalog */}
       <SeriesCatalog posts={posts} locale={locale} startIndex={start} totalPosts={allPosts.length} collectionSlug={isCollection ? seriesSlug : undefined} />

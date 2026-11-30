@@ -62,7 +62,9 @@
                 { id: "fNoteDate", api: "date", label: "日期", kind: "date" },
                 { id: "fTags", api: "tags", label: "标签（逗号分隔）", kind: "tags", placeholder: "知识库, 技巧" },
                 { id: "fNoteAliases", api: "aliases", label: "别名（逗号分隔）", kind: "list", placeholder: "旧名字, another-name",
-                  hint: "别名也是双链目标，全站唯一。改了旧的链接还能跳过来" }
+                  hint: "别名也是双链目标，全站唯一。改了旧的链接还能跳过来" },
+                { id: "fNoteSource", api: "source", label: "来源", kind: "text", placeholder: "sports-rehab/lesson-slug",
+                  hint: "指向一篇课文或文章。系列课文写 series-slug/post-slug，独立文章写 posts/slug。留空表示不挂在某一篇上。同一条会出现在那一页和「笔记」页。" }
             ]
         },
         series: {

@@ -20,6 +20,7 @@ import AuthorCard from '@/components/AuthorCard';
 import ShareBar from '@/components/ShareBar';
 import ImmersiveToggleButton from '@/components/ImmersiveToggleButton';
 import PostReadingShell from '@/components/PostReadingShell';
+import SourcedNotes from '@/components/SourcedNotes';
 import { siteConfig } from '../../site.config';
 import { getTranslator } from '@/lib/i18n';
 import { getPostUrl, getStaticPageUrl } from '@/lib/urls';
@@ -56,6 +57,7 @@ export default function PostLayout({ post, locale, relatedPosts, seriesPosts, se
   const bodyRenderer = post.sourceFormat === 'rst'
     ? <RstRenderer content={post.content} html={post.renderedHtml} latex={post.latex} slug={post.imageBaseSlug} slugRegistry={slugRegistry} />
     : <MarkdownRenderer content={post.content} latex={post.latex} slug={post.imageBaseSlug} slugRegistry={slugRegistry} />;
+  const sourcedNotes = <SourcedNotes post={post} locale={locale} />;
 
   // The article <header> is identical in both the normal and the immersive
   // article subtrees — extracting it as a variable lets us reference it in
@@ -141,6 +143,7 @@ export default function PostLayout({ post, locale, relatedPosts, seriesPosts, se
     <>
       {articleHeader}
       {bodyRenderer}
+      {sourcedNotes}
       <div className="mt-16 pt-8 border-t border-line">
         <Suspense fallback={null}>
           <PostNavigation prev={prevPost ?? null} next={nextPost ?? null} currentSlug={post.slug} collectionContexts={collectionContexts} />
@@ -192,6 +195,7 @@ export default function PostLayout({ post, locale, relatedPosts, seriesPosts, se
             )}
 
             {bodyRenderer}
+            {sourcedNotes}
 
             {siteConfig.posts?.authors?.showAuthorCard !== false && (
               <AuthorCard authors={post.authors} locale={locale} />
