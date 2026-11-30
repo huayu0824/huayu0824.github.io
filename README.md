@@ -60,6 +60,24 @@ content/
 
 Obsidian 里粘贴图片会存在 `index.md` 旁边（已配置 `attachmentFolderPath: "."`），构建时会自动带上。
 
+### 花羽运动康复笔记
+
+系列在 `content/series/sports-rehab/`。索引是目录，课文是带日期前缀的 Markdown，网址是 `/sports-rehab/<slug>/`。这个系列不进「文章」列表。
+
+挂在某一课上的笔记仍然是普通笔记，只有一份：
+
+```
+content/notes/<slug>.md
+```
+
+front matter 写 `source: sports-rehab/<课文 slug>`。课文页和「笔记」页读的是这同一个字段。
+
+```bash
+bun run new-note "标题" --source sports-rehab/kinesiology-foundations --md
+```
+
+Obsidian 可以插入模板 `templates/lesson-note.md`，把 source 改成那一课。写作后台的「笔记」里也有「来源」一栏，保存会提交到仓库。
+
 ---
 
 ## 用 Obsidian 写

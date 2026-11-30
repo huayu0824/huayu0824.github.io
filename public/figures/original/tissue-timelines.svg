@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" role="img" aria-labelledby="title">
+  <title id="title">不同组织的时间感</title>
+  <rect width="800" height="350" fill="#fafaf9"/>
+  <style>
+    .t { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#1c1917; }
+    .m { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#3f3a34; }
+    .w { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#fafaf9; }
+  </style>
+  
+  <text class="t" x="400" y="36" text-anchor="middle" font-size="20" font-weight="700">不同组织，不要共用一张日历</text>
+  <g font-size="15">
+    <text class="t" x="40" y="90" font-weight="700">肌肉</text>
+    <rect x="140" y="70" width="280" height="28" rx="8" fill="#059669"/>
+    <text class="m" x="440" y="90">血供相对好，日常动作往往回得较快</text>
+    <text class="t" x="40" y="150" font-weight="700">肌腱</text>
+    <rect x="140" y="130" width="420" height="28" rx="8" fill="#2f4c7a"/>
+    <text class="m" x="580" y="150">适应张力和速度需要更长时间</text>
+    <text class="t" x="40" y="210" font-weight="700">韧带</text>
+    <rect x="140" y="190" width="460" height="28" rx="8" fill="#8a5a12"/>
+    <text class="m" x="620" y="210">约束关节，恢复常慢于皮肤愈合</text>
+    <text class="t" x="40" y="270" font-weight="700">软骨</text>
+    <rect x="140" y="250" width="540" height="28" rx="8" fill="#8a4b2f"/>
+    <text class="m" x="700" y="270">几乎没有直接血供</text>
+  </g>
+  <text class="m" x="400" y="320" text-anchor="middle" font-size="14">条形只表示“相对更慢”，不是预后周数，更不是个人方案。</text>
+
+<g data-term-footer="1"><text x="16" y="340.0" font-size="10" fill="#047857" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif">muscle  ·  tendon  ·  ligament  ·  cartilage</text></g>
+</svg>

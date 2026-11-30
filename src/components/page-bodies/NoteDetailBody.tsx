@@ -1,5 +1,6 @@
 import { buildSlugRegistry, getBacklinks } from '@/lib/content/discovery';
 import { getNoteBySlug, getAdjacentNotes } from '@/lib/content/notes';
+import { requireNoteSource } from '@/lib/content/note-source';
 import { notFound } from 'next/navigation';
 import { siteConfig } from '../../../site.config';
 import { getTranslator } from '@/lib/i18n';
@@ -32,6 +33,7 @@ export default function NoteDetailBody({ locale, noteSlug }: NoteDetailBodyProps
   const backlinks = getBacklinks(note.slug, locale);
   const { prev, next } = getAdjacentNotes(note.slug, locale);
 
+  const source = requireNoteSource(note, locale);
   const showToc = note.toc !== false && note.headings.length > 0;
   const visibleBacklinks = note.backlinks !== false ? backlinks : [];
   const showSidebar = showToc || visibleBacklinks.length > 0;
@@ -78,6 +80,14 @@ export default function NoteDetailBody({ locale, noteSlug }: NoteDetailBodyProps
             <h1 className="mt-2 text-3xl md:text-4xl font-serif font-bold text-heading leading-tight">
               {note.title}
             </h1>
+            {source && (
+              <p className="mt-4 text-sm">
+                <Link href={localizeUrl(source.href, locale)} className="no-underline text-muted hover:text-accent transition-colors">
+                  <span className="font-medium text-accent">{t('note_source')}</span>
+                  <span> {source.label}</span>
+                </Link>
+              </p>
+            )}
             {note.tags.length > 0 && (
               <div className="flex flex-wrap gap-2 mt-4">
                 {note.tags.map(tag => (

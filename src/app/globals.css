@@ -1221,3 +1221,63 @@ html.dark .rst-rendered aside.admonition-danger {
 [data-reader-overlay="true"][data-reading-theme="sepia"] .prose h6 {
   color: var(--heading);
 }
+
+/* Click-to-flip term cards inside lesson prose. A hidden checkbox drives the
+ * turn so it works in the static export. Faces use the site type and colors. */
+.word-flip {
+  position: relative;
+  display: inline-block;
+  width: 10.5rem;
+  height: 4.5rem;
+  perspective: 800px;
+  cursor: pointer;
+}
+.word-flip-input {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.word-flip-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s;
+  transform-style: preserve-3d;
+}
+.word-flip-input:checked + .word-flip-inner {
+  transform: rotateY(180deg);
+}
+.word-flip-input:focus-visible + .word-flip-inner {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 0.5rem;
+}
+.word-flip-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.7rem;
+  border-radius: 0.5rem;
+  border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent);
+  background: var(--background);
+  color: var(--heading);
+  text-align: center;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.word-flip-back {
+  transform: rotateY(180deg);
+  background: color-mix(in srgb, var(--accent) 8%, var(--background));
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+}

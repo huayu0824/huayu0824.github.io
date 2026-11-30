@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-labelledby="title">
+  <title id="title">步态周期</title>
+  <rect width="860" height="330" fill="#fafaf9"/>
+  <style>
+    .t { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#1c1917; }
+    .m { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#3f3a34; }
+    .w { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#fafaf9; }
+  </style>
+  
+  <text class="t" x="430" y="34" text-anchor="middle" font-size="20" font-weight="700">一个步态周期：站立相和摆动相</text>
+  <rect x="40" y="70" width="500" height="54" rx="8" fill="#059669"/>
+  <text class="w" x="290" y="104" text-anchor="middle" font-size="18" font-weight="700">站立相 · 足在地上，承担体重并蹬离</text>
+  <rect x="540" y="70" width="270" height="54" rx="8" fill="#2f4c7a"/>
+  <text class="w" x="675" y="104" text-anchor="middle" font-size="18" font-weight="700">摆动相 · 足离地向前</text>
+
+    <rect x="40" y="150" width="88" height="90" rx="10" fill="#fff" stroke="#e0d6c6"/>
+    <text class="t" x="84" y="186" text-anchor="middle" font-size="13" font-weight="700">初次接触</text>
+    <text class="m" x="84" y="212" text-anchor="middle" font-size="12">着地</text>
+    <path d="M130 195 L138 195" stroke="#059669" stroke-width="2"/>
+    <rect x="140" y="150" width="88" height="90" rx="10" fill="#fff" stroke="#e0d6c6"/>
+    <text class="t" x="184" y="186" text-anchor="middle" font-size="13" font-weight="700">承重反应</text>
+    <text class="m" x="184" y="212" text-anchor="middle" font-size="12">减震</text>
+    <path d="M230 195 L238 195" stroke="#059669" stroke-width="2"/>
+    <rect x="240" y="150" width="88" height="90" rx="10" fill="#fff" stroke="#e0d6c6"/>
+    <text class="t" x="284" y="186" text-anchor="middle" font-size="13" font-weight="700">站立中期</text>
+    <text class="m" x="284" y="212" text-anchor="middle" font-size="12">越过支撑足</text>
+    <path d="M330 195 L338 195" stroke="#059669" stroke-width="2"/>
+    <rect x="340" y="150" width="88" height="90" rx="10" fill="#fff" stroke="#e0d6c6"/>
+    <text class="t" x="384" y="186" text-anchor="middle" font-size="13" font-weight="700">站立末期</text>
+    <text class="m" x="384" y="212" text-anchor="middle" font-size="12">足变硬</text>
+    <path d="M430 195 L438 195" stroke="#059669" stroke-width="2"/>
+    <rect x="440" y="150" width="88" height="90" rx="10" fill="#fff" stroke="#e0d6c6"/>
+    <text class="t" x="484" y="186" text-anchor="middle" font-size="13" font-weight="700">预摆</text>
+    <text class="m" x="484" y="212" text-anchor="middle" font-size="12">准备离地</text>
+    <path d="M530 195 L538 195" stroke="#059669" stroke-width="2"/>
+    <rect x="540" y="150" width="88" height="90" rx="10" fill="#fff" stroke="#e0d6c6"/>
+    <text class="t" x="584" y="186" text-anchor="middle" font-size="13" font-weight="700">摆动前期</text>
+    <text class="m" x="584" y="212" text-anchor="middle" font-size="12">把足抬起</text>
+    <path d="M630 195 L628 195" stroke="#059669" stroke-width="2"/>
+    <rect x="630" y="150" width="88" height="90" rx="10" fill="#fff" stroke="#e0d6c6"/>
+    <text class="t" x="674" y="186" text-anchor="middle" font-size="13" font-weight="700">摆动中期</text>
+    <text class="m" x="674" y="212" text-anchor="middle" font-size="12">越过对侧</text>
+    <path d="M720 195 L718 195" stroke="#059669" stroke-width="2"/>
+    <rect x="720" y="150" width="88" height="90" rx="10" fill="#fff" stroke="#e0d6c6"/>
+    <text class="t" x="764" y="186" text-anchor="middle" font-size="13" font-weight="700">摆动末期</text>
+    <text class="m" x="764" y="212" text-anchor="middle" font-size="12">准备再着地</text>
+    
+  <text class="m" x="430" y="280" text-anchor="middle" font-size="14">同一侧足再次着地，周期结束。走得越快，双支撑往往越短；跑则会出现腾空。</text>
+  <text class="m" x="430" y="304" text-anchor="middle" font-size="13">图中分期是常用教学顺序，不是固定百分比，也不要求每一步都“看起来标准”。</text>
+
+<g data-term-footer="1"><text x="16" y="320.0" font-size="10" fill="#047857" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif">stance phase  ·  swing phase  ·  initial contact  ·  toe off</text></g>
+</svg>

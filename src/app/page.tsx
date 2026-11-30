@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { isFeatureEnabled } from '@/lib/features';
 import { getAllSeries, getFeaturedSeries, getSeriesData } from '@/lib/content/series';
-import { getAllPosts, getFeaturedPosts } from '@/lib/content/posts';
+import { getFeaturedPosts, getListingPosts } from '@/lib/content/posts';
 import { getAllFlows, getRecentFlows } from '@/lib/content/flows';
 import { getAllBooks, getFeaturedBooks } from '@/lib/content/books';
 import { siteConfig } from '../../site.config';
@@ -65,10 +65,10 @@ export default function Home() {
     ? getRecentFlows(recentFlowsMax)
     : [];
   const needsPosts = has('featured-posts') || has('latest-posts');
-  const allPosts = needsPosts && isFeatureEnabled('posts') ? getAllPosts() : [];
+  const listingPosts = needsPosts && isFeatureEnabled('posts') ? getListingPosts() : [];
   const featuredPosts = has('featured-posts') && isFeatureEnabled('posts') ? getFeaturedPosts() : [];
 
-  const posts = allPosts.slice(0, latestPostsMax);
+  const posts = listingPosts.slice(0, latestPostsMax);
 
   // Prepare serializable data for client components
   const seriesItems: SeriesItem[] = has('featured-series') && isFeatureEnabled('series')
@@ -128,7 +128,7 @@ export default function Home() {
 
   // Stats for hero navigation chips
   const heroPostCount = has('hero') && isFeatureEnabled('posts')
-    ? (needsPosts ? allPosts : getAllPosts()).length
+    ? (needsPosts ? listingPosts : getListingPosts()).length
     : undefined;
   const heroSeriesCount = has('hero') && isFeatureEnabled('series') ? Object.keys(getAllSeries()).length : undefined;
   const heroBookCount = has('hero') && isFeatureEnabled('books') ? getAllBooks().length : undefined;

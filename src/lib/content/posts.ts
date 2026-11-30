@@ -135,10 +135,19 @@ export function getAllPosts(locale: string = DEFAULT_LOCALE): PostData[] {
  * Use this instead of getAllPosts() on any listing/pagination page.
  * Individual post routes and series pages still use getAllPosts() directly.
  */
-export function getListingPosts(locale: string = DEFAULT_LOCALE): PostData[] {
+/**
+ * Drop posts whose series is listed in `posts.excludeFromListing`.
+ * Series lessons stay reachable on their own URLs and on the series page;
+ * article listings (home, /posts, archive, feeds) skip them.
+ */
+export function withoutExcludedSeries<T extends { series?: string }>(posts: T[]): T[] {
   const excluded = new Set(siteConfig.posts?.excludeFromListing ?? []);
-  if (excluded.size === 0) return getAllPosts(locale);
-  return getAllPosts(locale).filter(p => !p.series || !excluded.has(p.series));
+  if (excluded.size === 0) return posts;
+  return posts.filter(post => !post.series || !excluded.has(post.series));
+}
+
+export function getListingPosts(locale: string = DEFAULT_LOCALE): PostData[] {
+  return withoutExcludedSeries(getAllPosts(locale));
 }
 
 export function getPostBySlug(slug: string, locale: string = DEFAULT_LOCALE): PostData | null {

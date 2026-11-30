@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" role="img" aria-labelledby="title">
+  <title id="title">力臂与脊柱负荷</title>
+  <rect width="800" height="360" fill="#fafaf9"/>
+  <style>
+    .t { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#1c1917; }
+    .m { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#3f3a34; }
+    .w { font-family: "Noto Sans SC","Microsoft YaHei","PingFang SC",sans-serif; fill:#fafaf9; }
+  </style>
+  
+  <text class="t" x="400" y="34" text-anchor="middle" font-size="20" font-weight="700">力臂一变，脊柱要对抗的力矩就变</text>
+  <g transform="translate(80,70)">
+    <text class="t" x="140" y="20" text-anchor="middle" font-size="16" font-weight="700">箱子靠近身体</text>
+    <g transform="translate(140,50)" stroke="#1c1917" fill="none" stroke-width="3" stroke-linecap="round">
+      <circle cx="0" cy="14" r="12"/>
+      <path d="M0 26 V100"/>
+      <path d="M0 50 L-20 70 L-16 100"/>
+      <path d="M0 50 L20 70 L16 100"/>
+      <path d="M0 40 L28 40"/>
+    </g>
+    <rect x="158" y="82" width="36" height="28" rx="3" fill="#8a4b2f"/>
+    <path d="M140 88 Q 122 88 122 120" fill="none" stroke="#059669" stroke-width="3"/>
+    <text class="m" x="110" y="200" text-anchor="middle" font-size="13">力臂短</text>
+    <text class="m" x="140" y="222" text-anchor="middle" font-size="13">屈曲力矩较小</text>
+  </g>
+  <g transform="translate(430,70)">
+    <text class="t" x="170" y="20" text-anchor="middle" font-size="16" font-weight="700">手臂伸直去够</text>
+    <g transform="translate(120,50)" stroke="#1c1917" fill="none" stroke-width="3" stroke-linecap="round">
+      <circle cx="0" cy="14" r="12"/>
+      <path d="M0 26 V100"/>
+      <path d="M0 50 L-20 70 L-16 100"/>
+      <path d="M0 50 L20 70 L16 100"/>
+      <path d="M0 40 L110 40"/>
+    </g>
+    <rect x="218" y="82" width="36" height="28" rx="3" fill="#8a4b2f"/>
+    <path d="M120 88 Q 80 88 80 140" fill="none" stroke="#8a4b2f" stroke-width="4"/>
+    <text class="m" x="90" y="200" text-anchor="middle" font-size="13">力臂长</text>
+    <text class="m" x="170" y="222" text-anchor="middle" font-size="13">同样重量，力矩明显更大</text>
+  </g>
+  <text class="m" x="400" y="330" text-anchor="middle" font-size="14">这是力学提醒，不是要求某个人必须提箱子。具体能不能提，要看当天的耐受。</text>
+
+<g data-term-footer="1"><text x="16" y="350.0" font-size="10" fill="#047857" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif">moment arm  ·  flexion moment</text></g>
+</svg>

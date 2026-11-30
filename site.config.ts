@@ -218,7 +218,8 @@ const baseConfig = {
             showInHeader: true,
             showAuthorCard: true,
         },
-        excludeFromListing: [] as string[],
+        // 系列课文不进文章列表、首页最新、归档和 RSS，只在「系列」里读。
+        excludeFromListing: ["sports-rehab"] as string[],
         archive: {
             showAuthors: true,
         },

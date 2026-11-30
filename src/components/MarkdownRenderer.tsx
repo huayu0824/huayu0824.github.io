@@ -6,6 +6,7 @@ import Mermaid from '@/components/Mermaid';
 import CodeBlock from '@/components/CodeBlock';
 import CodeGroup from '@/components/CodeGroup';
 import GithubAlert from '@/components/GithubAlert';
+import WordCards from '@/components/WordCards';
 import dynamic from 'next/dynamic';
 import ExternalLinkIcon from '@/components/ExternalLinkIcon';
 import ArticleCopyCleaner from '@/components/ArticleCopyCleaner';
@@ -311,6 +312,10 @@ export default function MarkdownRenderer({ content, latex = false, slug, slugReg
     'rss-feed': () => <RssFeedWidget />,
     'code-group': CodeGroup,
     'github-alert': GithubAlert,
+    // JSX (not a bare component reference) so the client card actually hydrates.
+    'word-cards': (props: { children?: React.ReactNode; 'data-title'?: string }) => (
+      <WordCards {...props} />
+    ),
     swiper: ({ children }: { children?: React.ReactNode }) => <div className="my-6 space-y-4">{children}</div>,
     slide: ({ children }: { children?: React.ReactNode }) => <div>{children}</div>,
     clientonly: ({ children }: { children?: React.ReactNode }) => <>{children}</>,
